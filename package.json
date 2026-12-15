@@ -11,7 +11,7 @@
   "dependencies": {
     "core-js": "^3.4.3",
     "vue": "^2.6.10",
-    "vue-i18n": "^8.0.0"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {
     "@kazupon/vue-i18n-loader": "^0.3.0",
